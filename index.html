@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pierre Feuille Ciseaux</title>
+
+  <!-- PyScript -->
+  <link rel="stylesheet" href="https://pyscript.net/releases/2024.9.1/core.css">
+  <script type="module" src="https://pyscript.net/releases/2024.9.1/core.js"></script>
+
+  <style>
+    body {
+      background-color: ivory;
+      font-family: Helvetica, sans-serif;
+      text-align: center;
+      margin: 0;
+      padding: 20px;
+    }
+
+    h1 {
+      color: rgb(17, 213, 177);
+      background-color: rgb(184, 150, 209);
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    .buttons {
+      margin-top: 40px;
+      display: flex;
+      justify-content: center;
+      gap: 50px;
+    }
+
+    button {
+      font-size: 80px;
+      background: none;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.2s;
+    }
+
+    button:hover {
+      transform: scale(1.2);
+    }
+
+    #resultat, #choix, #score {
+      margin-top: 30px;
+      font-size: 28px;
+    }
+
+    #final {
+      margin-top: 40px;
+      font-size: 50px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>👊 Pierre Feuille Ciseaux ✋✌️</h1>
+
+  <div class="buttons">
+    <button py-click="pfc('pierre')">👊</button>
+    <button py-click="pfc('feuille')">✋</button>
+    <button py-click="pfc('ciseaux')">✌️</button>
+  </div>
+
+  <div id="resultat"></div>
+  <div id="choix"></div>
+  <div id="final"></div>
+  <div id="score"></div>
+
+  <py-script src="jeu.py"></py-script>
+</body>
+</html>
